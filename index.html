@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UBER</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+
+        #parent{
+           display: flex;
+           justify-content: space-around;
+        }
+        .box{
+            margin-top: 50px;
+            margin-left: 70px;
+            margin-right: 70px;
+            width:550px;
+            height: 450px;
+        }
+        .box img{
+                width: 100%;
+                height: 100%;
+        }
+        #third{
+            display: flex;
+           justify-content: space-around;
+        }
+        .login{
+            margin-top: 50px;
+            margin-left: 70px;
+            margin-right: 70px;
+            width:550px;
+            height: 450px;
+        }
+        .login img{
+            width: 100%;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header><nav class="navbar navbar-expand-lg navbar-dark bg-black px-4">
+  <a class="navbar-brand" href="#">
+    <h1>Uber</h1>
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#uberNav" aria-controls="uberNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="uberNav">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <li class="nav-item"><a class="nav-link" href="#">Ride</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Earn</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Business</a></li>
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          About
+        </a>
+        <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+          <li><a class="dropdown-item" href="#">Company</a></li>
+          <li><a class="dropdown-item" href="#">Careers</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+      <li class="nav-item"><a class="nav-link" href="#">EN</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Help</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Log in</a></li>
+      <li class="nav-item">
+        <a class="btn btn-light text-black fw-bold ms-2" href="#">Sign up</a>
+      </li>
+    </ul>
+  </div>
+</nav></header>
+<section id="one">
+    <div class="container">
+        <div id="parent">
+        <div class="box" style="background-color: white;"><h1 style="color: black;">Go anywhere with  <br>  Uber</h1>
+        <input type="text" placeholder="pickup location" style="border-radius: 10px;width: 300px;border: none;background-color: rgb(225, 205, 205); height: 45px;">
+    <input type="text" placeholder="pickup location" style="border-radius: 10px;width: 300px;border: none;background-color: rgb(225, 205, 205); height: 45px;margin-top: 20px;">
+<input type="date" placeholder="Date" style="border-radius: 10px;width: 300px;border: none;background-color: rgb(225, 205, 205); height: 45px;margin-top: 20px;">
+<input type="datetime-local" placeholder="Now" style="border-radius: 10px;width: 300px;border: none;background-color: rgb(225, 205, 205); height: 45px;margin-top: 20px;"><br>
+<button style="width: 100px; margin-top: 20px;background-color: black;color: white;font-weight: 700;border-radius: 10px;height: 45px;font-size: 15px;">See Prices</button> <a href="" style="color: black;margin-left: 20px;">login to see your recent activity</a></div>
+        <div class="box">
+            <img src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_896,w_1344/v1712926828/assets/a3/cf8564-e2a6-418c-b9b0-65dd285c100b/original/3-2-ridesharing-new.jpg" alt="">
+        </div>
+    </div></div>
+    </section>
+   <div class="container"> 
+<section id="two" style="margin-left: 70px;margin-right: 70px;">
+    <h1>Suggestions</h1>
+    <div class="row gap-5 m-5" style="height: 200px;"><div class="col-2" style="width: 321px; background-color: antiquewhite;"><h5 class="p-3">Ride</h5>
+    <h6 class="p-3">Rentals
+Request a trip for a block of time and make multiple stops.</h6>
+<a href="" style="color: black;text-decoration: none;" class="p-3">Details</a></div>
+    <div class="col-2" style="width: 321px;background-color: antiquewhite;"><h5 class="p-3">Reserve</h5>
+    <h6 class="p-3">
+Reserve your ride in advance so you can relax on the day of your trip.
+
+Details</h6>
+<a href="" style="color: black;text-decoration: none;" class="p-3">Details</a></div>
+    <div class="col-2 " style="width: 321px;background-color: antiquewhite;"><h5 class="p-3">Intercity</h5>
+    <h6 class="p-3">
+Get convenient, affordable outstation cabs anytime at your door.
+
+Details</h6>
+<a href="" style="color: black;text-decoration: none;" class="p-3">Details</a></div>
+</div>
+<div class="row"><div class="row gap-5 m-5" style="height: 200px;"><div class="col-2" style="width: 321px; background-color: antiquewhite;"><h5 class="p-3">Ride</h5>
+    <h6 class="p-3">Rentals
+Request a trip for a block of time and make multiple stops.</h6>
+<a href="" style="color: black;text-decoration: none;" class="p-3">Details</a></div>
+    <div class="col-2" ></div>
+    <div class="col-2"></div>
+</div></div>
+</section></div>
+    <div class="container"><section id="three" style="margin-left: 70px;margin-right: 70px;">
+        <div id="third">
+            <div class="login"><h1 style="font-size: 35px;">Log in to see your account details</h1>
+            <h6 style="margin-top: 40px;font-size: 17px;">View past trips, tailored suggestions, support resources, and more.</h6>
+        <button class="border" style="background-color: black;height: 40px;color: white;margin-top: 10px;border-radius: 10px;">Login into your account</button> <a href="" style="text-decoration: none;margin-left: 5px;color: black;">Create an account</a></div>
+            <div class="login"><img src="https://www.uber-assets.com/image/upload/v1753139368/assets/85/0e6b6d-a29e-4960-bcab-46de99547d24/original/Signup-roundededge-1.svg" alt=""></div>
+        </div>
+        
+    </section></div>
+    <div class="container" ><section id="four" ><div class="plan"><h1>Plan For Later</h1></div>
+    <div class="plan"></div></section></div>
+
+</body>
+</html>
